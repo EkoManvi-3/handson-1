@@ -1,0 +1,8 @@
+[core]
+    remote = minio
+['remote "minio"']
+    url = s3://dvc
+    endpointurl = https://localhost:9000
+    access_key_id = KV2PBEBKJIS7868IGKJW
+    secret_access_key = Y2Lpmw7Xp0vjZu8d5Z3Xxf4V9NU6cSVCcZ2Nuf0k
+    ssl_verify = false
